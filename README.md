@@ -13,7 +13,7 @@ I enjoy participating in hackathons, experimenting with new technologies, and tu
 - 🎓 BCA Cloud Computing Student
 - 🐍 Learning Python and Django
 - 🤖 Building AI-powered applications
-- ☁️ Exploring Cloud Computing
+- ☁️ Currently Creating CloudPilot – Intelligent Cloud Management
 - 💡 Interested in AI, Cybersecurity and Software Development
 
 ---
